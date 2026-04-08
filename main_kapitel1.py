@@ -23,7 +23,7 @@ print (ort)
 
 #zweite übung damit ich verstehe wie das print funktioniert
 erstes_wort= "pauli"
-zweites_wort= "baxley"
+zweites_wort= "baxle y"
 
 ergebnis= erstes_wort +" "+ zweites_wort
 print (ergebnis)
